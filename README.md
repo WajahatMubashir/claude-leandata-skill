@@ -99,15 +99,6 @@ claude-leandata-skill/
 │       └── documentation-urls.md
 └── leandata-assistant.skill         ← Packaged file for 1-click Cowork install
 ```
-
----
-
-## Recommended GitHub Topics
-
-Add these when creating the repo for maximum discoverability:
-
-`claude-skill` `leandata` `salesforce` `martech` `revops` `marketing-automation` `flowbuilder` `claude-ai` `ai-skill` `marketing-ops` `lead-routing` `revenue-operations`
-
 ---
 
 ## Built By
